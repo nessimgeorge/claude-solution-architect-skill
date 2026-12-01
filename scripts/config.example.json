@@ -1,0 +1,33 @@
+{
+  "_note": "Illustrative values only. Replace with measured client data and current vendor prices.",
+  "prices_per_mtok": {
+    "large": [5, 25],
+    "medium": [3, 15],
+    "small": [1, 5]
+  },
+  "cache_read_multiplier": 0.1,
+  "p95_share_of_traffic": 0.2,
+  "volume_per_month": { "normal": 250, "peak": 900 },
+  "targets": { "p50_cost": 0.75, "p95_cost": 2.0 },
+  "profiles": {
+    "p50": [
+      { "name": "orchestrator", "tier": "large", "input_tokens": 180000, "cached_share": 0.7, "output_tokens": 6000 },
+      { "name": "sub_agents", "tier": "small", "count": 3, "input_tokens": 30000, "output_tokens": 2500 },
+      { "name": "verifier", "tier": "medium", "input_tokens": 15000, "output_tokens": 1500 }
+    ],
+    "p95": [
+      { "name": "orchestrator", "tier": "large", "input_tokens": 450000, "cached_share": 0.6, "output_tokens": 14000 },
+      { "name": "sub_agents", "tier": "small", "count": 5, "input_tokens": 60000, "output_tokens": 4000 },
+      { "name": "verifier", "tier": "medium", "input_tokens": 35000, "output_tokens": 3000 }
+    ]
+  },
+  "value": {
+    "build_cost": 470000,
+    "annual_run_cost_ex_model": 150000,
+    "benefit_lines": [
+      { "name": "time_saved", "annual_value": 570000 },
+      { "name": "business_outcome", "annual_value": 336000 }
+    ],
+    "sensitivity_factors": [0, 0.5, 1, 1.5]
+  }
+}
